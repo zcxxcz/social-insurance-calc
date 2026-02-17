@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #f3f6f8;
+  --app-ink: #152033;
+  --app-slate: #5f6f85;
+  --app-line: #d7e0ea;
+  --app-surface: #ffffff;
+  --app-accent: #0e7c86;
+  --app-accent-strong: #0a5e65;
+  --app-warning: #b45309;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--app-ink);
+  background-color: var(--app-bg);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgb(14 124 134 / 16%), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgb(36 83 166 / 12%), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgb(180 83 9 / 8%), transparent 34%);
+  background-attachment: fixed;
+  font-family: var(--font-ibm-plex-sans), sans-serif;
+}
+
+.app-container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .app-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-container {
+    padding-inline: 2rem;
+  }
+}
+
+.app-card {
+  border: 1px solid color-mix(in srgb, var(--app-line) 90%, transparent);
+  border-radius: 1.1rem;
+  background: rgb(255 255 255 / 90%);
+  padding: 1.5rem;
+  box-shadow: 0 20px 55px -34px rgb(15 32 60 / 45%);
+  backdrop-filter: blur(6px);
+}
+
+.app-button-primary,
+.app-button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.app-button-primary {
+  border: 1px solid transparent;
+  background: var(--app-accent);
+  color: #fff;
+}
+
+.app-button-primary:hover {
+  background: var(--app-accent-strong);
+  transform: translateY(-2px);
+}
+
+.app-button-secondary {
+  border: 1px solid var(--app-line);
+  background: #fff;
+  color: var(--app-ink);
+}
+
+.app-button-secondary:hover {
+  border-color: var(--app-accent);
+  color: var(--app-accent);
+}
+
+.app-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border: 1px solid var(--app-line);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.app-th {
+  background: #e9eff5;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--app-slate);
+}
+
+.app-td {
+  border-top: 1px solid var(--app-line);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: var(--app-ink);
+}

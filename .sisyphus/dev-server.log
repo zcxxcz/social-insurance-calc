@@ -1,0 +1,13 @@
+
+> social-insurance-calc@0.1.0 dev
+> next dev --port 3051
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3051
+- Network:       http://198.18.0.1:3051
+- Environments: .env.local
+
+✓ Starting...
+⨯ Unable to acquire lock at C:\Users\Administrator\Documents\opencode\social-insurance-calc\.next\dev\lock, is another instance of next dev running?
+  Suggestion: If you intended to restart next dev, terminate the other process, and then try again.
+[?25h
